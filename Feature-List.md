@@ -1,3 +1,5 @@
+Note: Detail feature list from which the core features will be selected from and added to github's Issues Tracker, per Milestone 1 requirements
+
 ### Log-in and Sign-up: Account registration and maintenance
 * Feature name: personal account to save and keep track of institutions, deadlines, requirements, etc. 
 * Description: Allow user to access these data in a hub, that is the app
