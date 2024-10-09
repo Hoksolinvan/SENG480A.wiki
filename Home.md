@@ -1,7 +1,10 @@
-# Welcome to the Wiki Page of EasyPath, a Career Guidance App!
+# Welcome to the Wiki Page of nurtuRe, an Education Tracking application!
 
-This app is designed to help high school students explore potential university degrees and career paths through an interactive quiz. Our goal is to provide personalized guidance based on students' interests, skills, and aspirations, making the process of career decision-making more informed and less daunting.
+This app is designed to help high school students track and manage their steps towards desired university degrees and career paths. Our goal is to provide convenience for students in process of working towards university admission. nurtuRe suggests programs fitting to the student's interests and other preferences, informs the student of deadlines and requirements, and congregates all these data into one hub. Students will no longer need to scour dozens of websites and webpages to keep track of everything. nurtuRe also present these in a clean and simple interface to ease the process to the maximum.
 
+# Meet the Team
+
+We are a team of five: Sam Oshry, Karn Dhaliwal, Umit Akirmak, Hoksolinvan Chhun, and Harry Lam. We work together, bringing the expertise of each, to make this app possible. Sam and Karn specialize in business aspects while Umit, Van, and Harry specialize in the technical department. By chiming in each other's background, we strive to bring new insights and use them to develop nurtuRe.
 
 
 
