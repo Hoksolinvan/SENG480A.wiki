@@ -6,6 +6,7 @@ This app is designed to help high school students track and manage their steps t
 
 We are a team of five: Sam Oshry, Karn Dhaliwal, Umit Akirmak, Hoksolinvan Chhun, and Harry Lam. We work together, bringing the expertise of each, to make this app possible. Sam and Karn specialize in business aspects while Umit, Van, and Harry specialize in the technical department. By chiming in each other's background, we strive to bring new insights and use them to develop nurtuRe.
 
+# Trello Board
 
-
+You can check the development process through our Trello board: https://trello.com/b/gb3WSlfj/nurture-startup
 
