@@ -3,7 +3,6 @@
 ## Project Overview
 - This Technical Documentation outlines the tools, and technologies used for the purpose of our project up-to-date to December 6th, 2024. Detailing progresses, integration and updates towards what is happening with the current software.
 
-
 # System Architecture
 
 ## High Level Architecture
