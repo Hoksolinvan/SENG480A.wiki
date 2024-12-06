@@ -38,3 +38,12 @@ Below are the key features of the app:
 * Adding information on financial aid
 * Adding more support features
 
+# AI-Usage Disclosure
+
+Throughout the project, as of December 6th 2024, AI tools were utilized for tasks such as:
+
+- Image generation
+- Mock data generation
+- Coding assistance
+- Learning & research
+
