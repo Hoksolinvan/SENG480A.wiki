@@ -14,4 +14,8 @@
 
 ### Compare Programs
 
-* Description: allows user to compare saved programs with each other. The qualities compared between one and another are (i) field of study, i.e. "Criteria," (ii) name of the institution, i.e. "University," (iii) location of the institution, (iv) type of degree conferred upon completion of the program, (v) application deadline of the program, (vi) estimated cost of the program
+* Description: allows user to compare saved programs with each other. The attributes compared between one and another are (i) field of study, i.e. "Criteria," (ii) name of the institution, i.e. "University," (iii) location of the institution, (iv) type of degree conferred upon completion of the program, (v) application deadline of the program, (vi) estimated cost of the program under assumptions that (a) the user is charged domestic rates for tuition, (b) the user completes the program following the timeline and courseload as suggested by th institution.
+
+* Location: feature is available under the "My Path" task hub.
+
+* Note: feature is only available to logged-in users.
