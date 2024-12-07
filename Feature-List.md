@@ -6,11 +6,11 @@
 
 ### Program Search/Query Function
 
-* Description: allows user to search for data of an existing program within EasyPath's database. Search is conducted through user input of keyword, or query. The current supported categories of keyword are (i) the name of the program, i.e. Computer Science or Commerce, (ii) the name of the institution of choice, i.e. University of Victoria, (iii) the location of choice, i.e. Victoria, British Columbia. 
+* Description: allows user to search for data of an existing program within EasyPath's database. Search is conducted through user input of keyword, or query. The current supported categories of keyword are (i) the name of the program, e.g. Computer Science or Commerce, (ii) the name of the institution of choice, e.g. University of Victoria, (iii) the location of choice, e.g. Victoria, British Columbia. 
 
 ### Scholarship Search/Query Function
 
-* Description: allows user to search for existing scholarship data within EasyPath's database. Search is conducted through user input of keyword, or query. The current supported category of keyword is the name of the scholarship, or keyword therein, i.e. Computer Science or Commerce. The user may also filter the list of existing scholarship data using provided filter options, the user can access this filter function by clicking on the filter icon situated next to the search bar.
+* Description: allows user to search for existing scholarship data within EasyPath's database. Search is conducted through user input of keyword, or query. The current supported category of keyword is the name of the scholarship, or keyword therein, e.g. Computer Science or Commerce. The user may also filter the list of existing scholarship data using provided filter options, the user can access this filter function by clicking on the filter icon situated next to the search bar.
 
 ### Compare Programs
 
